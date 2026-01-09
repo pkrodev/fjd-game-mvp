@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Farm MVP — pola na satelicie</title>
+
+    <!-- MapLibre -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/maplibre-gl@5.15.0/dist/maplibre-gl.css"
+    />
+    <script src="https://unpkg.com/maplibre-gl@5.15.0/dist/maplibre-gl.js"></script>
+
+    <!-- MapLibre TerraDraw control (WaterGIS) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@watergis/maplibre-gl-terradraw@latest/dist/maplibre-gl-terradraw.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@watergis/maplibre-gl-terradraw@latest/dist/maplibre-gl-terradraw.umd.js"></script>
+
+    <link rel="stylesheet" href="./styles/app.css" />
+  </head>
+
+  <body>
+    <div id="map"></div>
+
+    <div class="hud">
+      <span class="pill">Pola: <b id="count">0</b></span>
+      <span class="muted" id="status">Tryb: —</span>
+
+      <button id="btnPolygon">Rysuj pole</button>
+      <button id="btnSelect">Zaznacz/edytuj</button>
+      <button id="btnDeleteSel">Usuń zaznaczone</button>
+      <button id="btnClear">Wyczyść wszystko</button>
+
+      <span class="muted">Skok:</span>
+      <input id="lat" placeholder="lat" />
+      <input id="lng" placeholder="lng" />
+      <button id="btnGo">Idź</button>
+
+      <span class="muted" id="hint"></span>
+    </div>
+
+    <!-- Entry -->
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
